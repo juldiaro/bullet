@@ -67,7 +67,7 @@ regalos de tiempo limitado: recuadro «x10» (10 cajas de suministros) y el cono
 «LIMITED EDITION». Ese texto es
 promocional, así que **no va en el arte base**: va en un **Artwork Override** del DLC (Steamworks > página de tienda
 del DLC > Recursos gráficos > sustitución del arte / «Artwork Override»), con fecha de inicio la de hoy (o la de
-publicación) y **fecha de fin el 31 de enero de 2027, 23:59 (hora del Pacífico)**, cuando se acaba el cono. Al terminar
+publicación) y **fecha de fin el 31 de enero de 2028, 23:59 (hora del Pacífico)**, cuando se acaba el cono. Al terminar
 el override, Steam vuelve solo al arte base. En el formulario del override marca que es contenido promocional.
 
 | Recurso de Steam | Inglés (predeterminado) | Español |
