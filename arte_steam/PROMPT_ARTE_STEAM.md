@@ -17,7 +17,8 @@ Steam pide que el arte de la tienda represente el juego, así que esto lo mejora
 - **No escribas contraseñas, códigos de Steam Guard ni datos bancarios o fiscales.** Si algo los pide, para y avísame.
 - **No pulses "Publicar", "Enviar para revisión" ni "Preparar para publicar" sin preguntarme.** Sube las imágenes y
   guarda; antes de publicar, enséñame un resumen de lo que cambiaste.
-- **No cambies textos, precios, fechas, etiquetas ni capturas de pantalla**: solo las imágenes de esta lista.
+- **No cambies textos, precios, fechas, etiquetas, capturas de pantalla ni los iconos del juego** (el de la comunidad y
+  el del cliente se quedan como están): solo las imágenes de esta lista.
 - Si Steamworks rechaza una imagen (tamaño, peso, formato), dime cuál y el mensaje exacto; no la edites tú.
 - Si no puedes subir un archivo desde una URL, descárgalo y súbelo; si tampoco puedes, dime el nombre del archivo y yo
   lo elijo en el selector (los tengo en mi PC en `E:\space\CallOfBullet\bullet\arte_steam\`).
@@ -45,14 +46,6 @@ Base de las URL: `https://raw.githubusercontent.com/juldiaro/bullet/main/arte_st
 - El héroe **no lleva logo** a propósito (Steam pone el logo encima). Los personajes están a la derecha.
 - En la herramienta de posición del logo: **abajo a la izquierda**, que no tape a los personajes, y guárdalo.
 - El logo es el mismo de antes; si Steamworks dice que no hay cambios, déjalo como está.
-
-### Iconos del juego (Steamworks > Datos de la aplicación / Activos de la comunidad y del cliente)
-| Recurso de Steam | Archivo |
-|---|---|
-| Icono de la comunidad 184×184 (JPG) | `iconos/community_icon_184.jpg` |
-| Icono del cliente (.ico) | `iconos/client_icon.ico` |
-
-Si no encuentras dónde van, dime en qué página estás y lo vemos juntos.
 
 ### DLC Pack Fundador (AppID 5614510) — su página de tienda > Recursos gráficos
 | Recurso de Steam | Archivo |
