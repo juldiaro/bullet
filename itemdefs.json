@@ -114,6 +114,22 @@
       "tags": "tipo:sombrero;rareza:comun"
     },
     {
+      "itemdefid": 1008,
+      "type": "item",
+      "name": "Cono de tráfico",
+      "name_spanish": "Cono de tráfico",
+      "description": "Edición limitada: regalo del Pack Fundador hasta el 31 de enero de 2027. Sombrero para cualquier bala. No se puede intercambiar, pero sí vender en el Mercado. Rareza: Legendario.",
+      "display_type": "sombrero",
+      "icon_url": "https://raw.githubusercontent.com/juldiaro/bullet/main/icons/cosmetico_cone.png",
+      "icon_url_large": "https://raw.githubusercontent.com/juldiaro/bullet/main/icons/cosmetico_cone.png",
+      "name_color": "FFA51F",
+      "background_color": "1A1D24",
+      "rareza": "legendario",
+      "tradable": false,
+      "marketable": true,
+      "tags": "tipo:sombrero;rareza:legendario;edicion:limitada"
+    },
+    {
       "itemdefid": 2000,
       "type": "item",
       "name": "Color de bala: Latón",
@@ -1244,6 +1260,24 @@
       "name": "Recompensa de la demo",
       "bundle": "100x3",
       "promo": "played:5715720/30",
+      "granted_manually": true,
+      "hidden": true
+    },
+    {
+      "itemdefid": 108,
+      "type": "bundle",
+      "name": "Regalo del Pack Fundador: cajas",
+      "bundle": "100x10",
+      "promo": "owns:5614510",
+      "granted_manually": true,
+      "hidden": true
+    },
+    {
+      "itemdefid": 109,
+      "type": "bundle",
+      "name": "Regalo del Pack Fundador: cono de tráfico",
+      "bundle": "1008x1",
+      "promo": "owns:5614510",
       "granted_manually": true,
       "hidden": true
     }

@@ -55,8 +55,17 @@ Base de las URL: `https://raw.githubusercontent.com/juldiaro/bullet/main/arte_st
 | Cápsula principal 1232×706 | `dlc_pack_fundador/main_capsule_1232x706.png` |
 | Cápsula vertical 748×896 | `dlc_pack_fundador/vertical_capsule_748x896.png` |
 
-Salen las 7 balas del pack (HUNTER, MAGNUM, FULL METAL, YUNQUE, PLOMO, BONEBREAKER y PACIFISTA) con el texto
-«PACK FUNDADOR». Si Steam pide para el DLC algún otro recurso de esta lista que no tenga, dímelo y lo genero.
+Salen las 7 balas del pack (HUNTER, MAGNUM, FULL METAL, YUNQUE, PLOMO, BONEBREAKER y PACIFISTA) con colores
+metalizados, el texto «PACK FUNDADOR» y lo que regala ahora el pack: **10 cajas de suministros** (recuadro «x10») y el
+sombrero **Cono de tráfico** (edición limitada, hasta el 31 de enero de 2027). Si Steam pide para el DLC algún otro
+recurso de esta lista que no tenga, dímelo y lo genero.
+
+## Inventario de Steam (solo si te lo confirmo)
+Para que el DLC dé las 10 cajas y el cono, Steam necesita las definiciones de objetos nuevas:
+`https://raw.githubusercontent.com/juldiaro/bullet/main/itemdefs.json` (añade el objeto 1008 «Cono de tráfico», no
+intercambiable pero vendible en el Mercado, y las promociones 108 y 109 para quien tiene el DLC 5614510).
+Steamworks > (juego 5536170) > Servicios comunitarios > Inventario de Steam > Definiciones de objetos: **pregúntame
+antes de subirlo**; tras subirlo, dime si Steam muestra algún error.
 
 ## Al terminar
 1. Abre la vista previa de la tienda del juego y la del DLC y comprueba que se ven las imágenes nuevas.
