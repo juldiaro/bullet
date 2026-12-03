@@ -50,9 +50,9 @@ Base de las URL: `https://raw.githubusercontent.com/juldiaro/bullet/main/arte_st
 ### DLC Pack Fundador (AppID 5614510) — su página de tienda > Recursos gráficos
 Hay **dos juegos de imágenes**, cada uno en **español e inglés**:
 
-**1. Arte base (el normal, sin fechas).** Solo lleva el logo de STRAY BULLET y el nombre del DLC
-(«PACK FUNDADOR» / «FOUNDER PACK»), así que la casilla de Steam «no contiene texto adicional aparte del logo» es
-verdad. Sube la versión en inglés como la predeterminada y la española en el idioma **Español - España** (y también en
+**1. Arte base (el normal, sin fechas).** Las 7 balas **sin el cono de tráfico** (el cono es de tiempo limitado), y
+como texto solo el logo de STRAY BULLET y el nombre del DLC («PACK FUNDADOR» / «FOUNDER PACK»), así que la casilla de
+Steam «no contiene texto adicional aparte del logo» es verdad. Sube la versión en inglés como la predeterminada y la española en el idioma **Español - España** (y también en
 **Español - Latinoamérica**).
 
 | Recurso de Steam | Inglés (predeterminado) | Español |
@@ -62,8 +62,9 @@ verdad. Sube la versión en inglés como la predeterminada y la española en el 
 | Cápsula principal 1232×706 | `dlc_pack_fundador/ingles/main_capsule_1232x706.png` | `dlc_pack_fundador/espanol/main_capsule_1232x706.png` |
 | Cápsula vertical 748×896 | `dlc_pack_fundador/ingles/vertical_capsule_748x896.png` | `dlc_pack_fundador/espanol/vertical_capsule_748x896.png` |
 
-**2. Arte promocional (Artwork Override con fechas).** Las mismas imágenes con los regalos de tiempo limitado:
-recuadro «x10» (10 cajas de suministros) y el cono con «EDICIÓN LIMITADA» / «LIMITED EDITION». Ese texto es
+**2. Arte promocional (Artwork Override con fechas).** La bala del centro **lleva el cono de tráfico** y salen los
+regalos de tiempo limitado: recuadro «x10» (10 cajas de suministros) y el cono con «EDICIÓN LIMITADA» /
+«LIMITED EDITION». Ese texto es
 promocional, así que **no va en el arte base**: va en un **Artwork Override** del DLC (Steamworks > página de tienda
 del DLC > Recursos gráficos > sustitución del arte / «Artwork Override»), con fecha de inicio la de hoy (o la de
 publicación) y **fecha de fin el 31 de enero de 2027, 23:59 (hora del Pacífico)**, cuando se acaba el cono. Al terminar
@@ -76,12 +77,12 @@ el override, Steam vuelve solo al arte base. En el formulario del override marca
 | Cápsula principal 1232×706 | `dlc_pack_fundador_promo/ingles/main_capsule_1232x706.png` | `dlc_pack_fundador_promo/espanol/main_capsule_1232x706.png` |
 | Cápsula vertical 748×896 | `dlc_pack_fundador_promo/ingles/vertical_capsule_748x896.png` | `dlc_pack_fundador_promo/espanol/vertical_capsule_748x896.png` |
 
-- La cápsula pequeña es igual en los dos juegos (a ese tamaño no caben los regalos); si el override no la pide, sáltala.
+- La cápsula pequeña no lleva los recuadros (no caben), pero en la promo sí sale el cono.
 - Si Steamworks no deja poner fechas a un override, o pide otra cosa que no esté aquí, **para y dime qué muestra**; no
   subas el arte con «x10» / «EDICIÓN LIMITADA» como arte base.
 
 Salen las 7 balas del pack (HUNTER, MAGNUM, FULL METAL, YUNQUE, PLOMO, BONEBREAKER y PACIFISTA) con sus colores
-originales y la bala del centro con el cono de tráfico. Si Steam pide para el DLC algún otro recurso que no tenga,
+originales; en la promo, la del centro con el cono de tráfico. Si Steam pide para el DLC algún otro recurso que no tenga,
 dímelo y lo genero.
 
 ## Inventario de Steam (solo si te lo confirmo)
